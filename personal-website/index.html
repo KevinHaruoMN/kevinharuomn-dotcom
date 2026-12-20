@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Morikawa-Nascimento – Aerospace Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Kevin Morikawa-Nascimento, aerospace and mechanical engineering student at the University at Buffalo and member of the UB AIAA Design/Build/Fly team.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  --accent:#F28C1B;
+  --accent-text:#A04A0B;
+  --navy:#0F1E2E;
+  --bg:#F5F6F8;
+  --line:#DCE1E7;
+  --muted:#46566A;
+  --body:#2E3D4F;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--navy);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+img{display:block;max-width:100%}
+a{color:var(--accent-text)}a:hover{color:#7A3807}
+.wrap{max-width:1160px;margin:0 auto;padding-left:32px;padding-right:32px}
+
+/* Header / hero */
+header{background:var(--navy);color:var(--bg)}
+nav{padding-top:20px;padding-bottom:20px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+nav .logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;color:var(--bg);text-decoration:none;letter-spacing:.02em}
+nav .links{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px}
+nav .links a{color:#D5DCE4;text-decoration:none}
+nav .links a:hover{color:#fff;text-decoration:underline}
+.hero{padding-top:48px;padding-bottom:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero-text{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+h1{margin:0;font-size:clamp(38px,6vw,60px);line-height:1.02;font-weight:700;letter-spacing:-.02em}
+.lede{margin:0;font-size:19px;color:#C9D2DC;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btns{margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.primary{background:var(--accent);color:var(--navy)}
+.btn.primary:hover{color:var(--navy);filter:brightness(1.08)}
+.btn.ghost{border:1.5px solid #5B6B7C;color:var(--bg)}
+.btn.ghost:hover{color:#fff;border-color:#9AA8B6}
+.hero figure{flex:1 1 420px;min-width:0;margin:0}
+.hero img{width:100%;aspect-ratio:770/412;object-fit:cover;border-radius:10px}
+.hero figcaption{font-size:13px;color:#9AA8B6;margin-top:10px}
+
+/* Highlight strip */
+.strip{background:var(--accent)}
+.strip .wrap{padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;gap:8px 40px;font-size:15px;font-weight:600;color:var(--navy)}
+
+/* Sections */
+main section{padding:72px 0 32px;border-top:1px solid var(--line);margin-top:56px}
+main section:first-child{padding-top:88px;border-top:0;margin-top:0}
+.kicker{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-text)}
+h2{margin:0 0 16px;font-size:clamp(30px,4.5vw,40px);line-height:1.1}
+h3{margin:0}
+p{margin-top:0}
+.cols{display:flex;flex-wrap:wrap;gap:32px 56px}
+.cols .text{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.cols .text p{margin:0}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px}
+.facts{flex:1 1 340px;min-width:0;padding:24px;display:flex;flex-direction:column;gap:14px;font-size:15px;align-self:flex-start}
+.facts strong{display:block;margin-bottom:4px}
+.facts span{color:var(--muted)}
+.gallery{display:grid;gap:20px;margin-top:48px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.gallery.wide{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:20px}
+figure{margin:0}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.gallery figcaption{font-size:14px;margin-top:10px}
+.gallery.wide figcaption{color:var(--muted)}
+.feature{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:center}
+.feature figure{flex:1 1 380px;min-width:0}
+.feature img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.feature .text{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.feature .text p,.feature h2{margin:0}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+article.card{padding:28px;display:flex;flex-direction:column;gap:8px}
+article.card .when{margin:0;font-size:14px;color:var(--muted)}
+article.card h3{font-size:22px}
+article.card p{margin:0;color:var(--body)}
+#leadership h2,#skills h2,#education h2{margin-bottom:32px}
+.skills{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.skills h3{font-size:18px;margin-bottom:10px}
+.skills p{margin:0;color:var(--body)}
+.edu{display:flex;flex-direction:column;gap:28px}
+.edu .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px}
+.edu h3{font-size:22px}
+.edu p{margin:4px 0 0;color:var(--body)}
+.edu .row>p{margin:0;color:var(--muted)}
+
+/* Contact */
+#contact{background:var(--navy);color:var(--bg);margin-top:88px}
+#contact .wrap{padding-top:72px;padding-bottom:72px;display:flex;flex-wrap:wrap;gap:32px 48px;align-items:center}
+#contact img{width:140px;height:140px;border-radius:50%;object-fit:cover}
+#contact .text{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:14px}
+#contact h2{margin:0}
+#contact p{margin:0;color:#C9D2DC}
+footer{background:var(--navy);margin:0;padding:20px 32px 28px;text-align:center;font-size:13px;color:#9AA8B6}
+footer p{margin:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (max-width:560px){.wrap{padding-left:20px;padding-right:20px}.hero{gap:32px}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#top">KMN</a>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="wrap hero">
+    <div class="hero-text">
+      <p class="eyebrow">Aerospace &amp; Mechanical Engineering · University at Buffalo</p>
+      <h1>Kevin Morikawa-Nascimento</h1>
+      <p class="lede">Sophomore in the Honors College at UB's School of Engineering and Applied Sciences. I design, build and fly aircraft with UB's AIAA Design/Build/Fly team, and I'm looking for internship or co-op roles for Summer 2027.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <!-- TODO: add your resume, e.g. put resume.pdf in this folder and uncomment:
+        <a class="btn ghost" href="resume.pdf">Resume</a> -->
+        <a class="btn ghost" href="https://www.linkedin.com/in/kevin-morikawa-nascimento-963794332">LinkedIn</a>
+      </div>
+    </div>
+    <figure>
+      <img src="assets/31314094c39c9240cde5753d2f789faf.jpg" alt="Kevin holding the Razorbill V3 aircraft on an airfield apron">
+      <figcaption>With Razorbill V3, the final version of our Design/Build/Fly aircraft.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap"><span>B.S. expected 2029</span><span>Secretary, UB AIAA</span><span>Secretary, UB Pilots Association</span><span>New York City area</span></div>
+</div>
+
+<main class="wrap">
+
+  <section id="projects">
+    <p class="kicker">Project 01 · 2025–26 season</p>
+    <h2>Razorbill – UB AIAA Design/Build/Fly aircraft</h2>
+    <div class="cols">
+      <div class="text">
+        <p>In my first year on UB's AIAA team, I helped take the Razorbill from a first prototype on the shop bench to a flying final version, then traveled with the team to the AIAA Design/Build/Fly competition.</p>
+        <p>I worked hands-on in CAD, carbon fiber and 3D printing, and saw how each prototype improved on the last. At the competition I talked with dozens of teams about how they solved the same challenges.</p>
+      </div>
+      <div class="card facts">
+        <!-- TODO: add "My contribution" (which parts or subsystem you designed, built or tested)
+             and "Result" (competition result, flight score or key spec) as extra <div> blocks here. -->
+        <div><strong>Tools and methods</strong><span>CAD · Carbon fiber composites · 3D printing · Iterative prototyping</span></div>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <figure><img src="assets/7d51f4b54085fde6db67d579604a8883.jpg" alt="Razorbill V1 carbon fiber fuselage on a cluttered shop bench" loading="lazy"><figcaption><strong>V1</strong> · First prototype in the shop</figcaption></figure>
+      <figure><img src="assets/76436fede6ac3193d5dbc5af9cc11e3d.jpg" alt="Razorbill prototype on grass during field testing" loading="lazy"><figcaption><strong>Testing</strong> · Iterating between versions</figcaption></figure>
+      <figure><img src="assets/365db786abe73f80ab4e3fdfdf5eb9c7.jpg" alt="Razorbill V3 on the airfield" loading="lazy"><figcaption><strong>V3</strong> · Final version</figcaption></figure>
+      <figure><img src="assets/cebe6c5f2ba21a008e6953e790417ff2.jpg" alt="Razorbill in flight over the airfield" loading="lazy"><figcaption><strong>Flight</strong> · Razorbill in the air</figcaption></figure>
+    </div>
+    <div class="gallery wide">
+      <figure><img src="assets/ee3c0cb12109bff51e4d7178bb40a1d8.jpg" alt="Kevin using an angle grinder at a bench vise" loading="lazy"><figcaption>Fabrication in the team workshop</figcaption></figure>
+      <figure><img src="assets/e3f9d8b6a4ab0bc1021436a033ad2907.jpg" alt="UB AIAA team posing with Razorbill on the airfield" loading="lazy"><figcaption>The team with Razorbill</figcaption></figure>
+      <figure><img src="assets/e1ecf5db034a17d3f3899e33063e9fca.jpg" alt="Teams gathered in a hangar at the Design/Build/Fly competition" loading="lazy"><figcaption>The hangar at the DBF competition</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure><img src="assets/8e21da96ff23a819943edb688df105fb.jpg" alt="Kevin crouching beside his yellow and white RC aircraft" loading="lazy"></figure>
+    <div class="text">
+      <p class="kicker" style="margin:0">Project 02 · Summer 2026</p>
+      <h2>Personal RC aircraft</h2>
+      <p>After competition season I built my own RC aircraft, with guidance from teammates who had done it themselves. My first test flight didn't get airborne, but the plane came through without serious damage.</p>
+      <p>Using what my teammates had taught me, I worked out the fixes it needs.</p>
+      <!-- TODO: add what went wrong, what changes for V2, and the current status. -->
+    </div>
+  </section>
+
+  <section id="leadership">
+    <h2>Leadership</h2>
+    <div class="grid">
+      <article class="card">
+        <p class="when">Aug 2026 – present</p>
+        <h3>Secretary, AIAA Student Chapter at UB</h3>
+        <p>Member since my first semester (Fall 2025). Design/Build/Fly team member; attended the DBF competition in person.</p>
+        <!-- TODO: add your secretary duties (meeting minutes, communications, event planning, etc.) -->
+      </article>
+      <article class="card">
+        <p class="when">Aug 2026 – present</p>
+        <h3>Secretary, UB Pilots Association</h3>
+        <!-- TODO: add what the association does and your responsibilities. -->
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Design</h3><p>CAD<br>Aircraft design and iteration</p></div>
+      <div><h3>Fabrication</h3><p>Carbon fiber composites<br>3D printing<br>Shop and power tools</p></div>
+      <div><h3>Testing</h3><p>RC aircraft build and flight testing<br>Diagnosing failures between prototypes</p></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div class="row">
+        <div><h3>University at Buffalo, School of Engineering and Applied Sciences</h3><p>Honors College</p></div>
+        <p>Aug 2025 – expected 2029</p>
+      </div>
+      <div class="row">
+        <div><h3>Baccalaureate School for Global Education</h3><p>International Baccalaureate (IB)</p></div>
+        <p>2019 – 2025</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section id="contact">
+  <div class="wrap">
+    <img src="assets/2eafcb3c3e96935c7172a4e069afe685.jpg" alt="Portrait of Kevin Morikawa-Nascimento">
+    <div class="text">
+      <h2>Let's build something that flies.</h2>
+      <p>I'm open to internships and co-ops in aerospace and mechanical engineering.</p>
+      <div class="btns">
+        <!-- TODO: add your email:
+        <a class="btn primary" href="mailto:you@example.com">you@example.com</a> -->
+        <a class="btn primary" href="https://www.linkedin.com/in/kevin-morikawa-nascimento-963794332">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <footer><p>© 2026 Kevin Morikawa-Nascimento</p></footer>
+</section>
+
+</body>
+</html>
